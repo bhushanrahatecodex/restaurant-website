@@ -1,0 +1,200 @@
+/* ========================================
+   Global Reset
+======================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #121212;
+    color: #eee;
+}
+
+/* ========================================
+   Header
+======================================== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    background: rgba(30, 30, 30, 0.95);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: top 0.3s;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* ========================================
+   Hero Section
+======================================== */
+.about-hero {
+    padding: 12rem 5% 6rem;
+    text-align: center;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("https://source.unsplash.com/1600x600/?restaurant,food") center/cover no-repeat;
+    color: #FFD700;
+}
+
+.about-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 0.8rem;
+}
+
+.about-hero p {
+    font-size: 1.2rem;
+    color: #fff3cc;
+}
+
+/* ========================================
+   Sections
+======================================== */
+
+
+
+section {
+    padding: 4rem 5%;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+p {
+    color: #eee;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+section img {
+    max-width: 100%;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.2);
+    margin-top: 1.5rem;
+}
+
+.about {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 25px;
+    line-height: 1.8;
+    background: #111;
+    color: #f1f1f1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+}
+
+.about h2,
+.about h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.about ul {
+    list-style: square;
+    margin: 15px 0 25px 20px;
+    color: #ddd;
+}
+
+.about p {
+    color: #ccc;
+}
+
+/* ========================================
+   Team Section
+======================================== */
+.team-images {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.team-images img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* ========================================
+   Footer
+======================================== */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(30, 30, 30, 0.95);
+    color: #FFD700;
+    margin-top: 2rem;
+}
+
+/* ========================================
+   Responsive
+======================================== */
+@media (max-width: 768px) {
+    .team-images img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-images {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-hero h1 {
+        font-size: 1.5rem;
+    }
+}
+
+footer {
+    background: #1a1a1a;
+    color: #ccc;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}

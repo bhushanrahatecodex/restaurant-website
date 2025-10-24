@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhushan Restaurant | Menu</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">B.R</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+    
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="menu-hero">
+        <h1>Our Menu</h1>
+        <p>Explore our delicious dishes.</p>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <div class="menu-section">
+            <h2>Available Dishes</h2>
+            <div class="menu-list" id="menu-list">
+                <!-- Owner yaha se jitne chahe items add karega -->
+                <div class="menu-item" data-price="250">Veg Biryani – ₹250 <button class="add-btn">Add</button></div>
+                <div class="menu-item" data-price="230">Mixed Vegetable Curry – ₹230 <button
+                        class="add-btn">Add</button></div>
+                <div class="menu-item" data-price="200">Chole Bhature – ₹200 <button class="add-btn">Add</button></div>
+                <div class="menu-item" data-price="300">Chicken Biryani – ₹300 <button class="add-btn">Add</button>
+                </div>
+                <div class="menu-item" data-price="320">Butter Chicken – ₹320 <button class="add-btn">Add</button></div>
+                <div class="menu-item" data-price="350">Fish Curry – ₹350 <button class="add-btn">Add</button></div>
+                <div class="menu-item" data-price="400">Mutton Rogan Josh – ₹400 <button class="add-btn">Add</button>
+                </div>
+            </div>
+
+            <!-- Owner Controls -->
+            <div class="owner-controls">
+                <input type="text" id="dishName" placeholder="Dish Name">
+                <input type="number" id="dishPrice" placeholder="Price (₹)">
+                <button id="addDish">+ Add Dish</button>
+            </div>
+        </div>
+
+        <!-- Cart -->
+        <div class="cart">
+            <h2>🛒 Your Order</h2>
+            <ul id="cart-items"></ul>
+            <p id="total">Total: ₹0</p>
+            <button id="orderNow">Order Now</button>
+            <p class="note">* Home delivery not available. This order is only valid within our restaurant.</p>
+        </div>
+    </main>
+
+    <!-- Special Dishes -->
+    <section class="special-dishes">
+        <h2>Chef’s Recommendations</h2>
+        <div class="dish-list">
+            <div class="dish">
+                <h4>Paneer Tikka Masala</h4>
+                <p>Our signature dish loved by all customers</p>
+            </div>
+            <div class="dish">
+                <h4>Chicken Biryani</h4>
+                <p>Cooked with secret spices & long-grain basmati rice</p>
+            </div>
+            <div class="dish">
+                <h4>Chocolate Lava Cake</h4>
+                <p>Perfect sweet ending to your meal</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Bhushan's Restaurant. All rights reserved.</p>
+        <div class="footer-content">
+            <p><strong>Address:</strong> 123 MG Road, Pune, India</p>
+            <p><strong>Phone:</strong> +91 8669147590</p>
+            <p><strong>Email:</strong> contact@myrestaurant.com</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+
+</html>

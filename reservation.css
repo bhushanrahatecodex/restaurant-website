@@ -1,0 +1,143 @@
+/* ===== GLOBAL ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: #FFD700;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 4%;
+    background: rgba(30, 30, 30, 0.95);
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    transition: top 0.3s;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #FFD700;
+    border: 2px solid #FFD700;
+    padding: 0.5rem 1rem;
+    border-radius: 50%;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    margin-left: 2rem;
+    font-weight: 500;
+    transition: color 0.3s;
+    flex-wrap: wrap;
+}
+
+nav a:hover {
+    color: #FFD700;
+}
+
+/* ===== RESERVATION SECTION ===== */
+.reservation {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: #111;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.container p {
+    margin-bottom: 25px;
+    font-size: 16px;
+    color: #ccc;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #FFD700;
+    border-radius: 6px;
+    background: #000;
+    color: #FFD700;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #FFA500;
+    outline: none;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background: #FFD700;
+    border: none;
+    border-radius: 6px;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #FFA500;
+}
+
+/* Confirmation */
+.confirmation {
+    display: none;
+    margin-top: 20px;
+    padding: 12px;
+    background: #222;
+    border: 1px solid #FFD700;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #FFD700;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+    border-top: 2px solid #FFD700;
+    margin-top: 40px;
+}
